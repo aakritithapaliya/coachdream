@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Coach New York — Heritage Lookbook</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<style>
+		/* Custom CSS on index.html: oxblood offset shadow frame, warm cream palette, and gold-accented stylist bar */
+		.editorial-hero {
+			border: 2px solid #5a1829;
+			box-shadow: 8px 8px 0px #5a1829;
+			background-color: #fffdf9;
+		}
+	</style>
+</head>
+<body>
+	<div class="masthead">
+		<a href="index.html"><img src="images/logo.png" alt="Coach New York Logo"></a>
+		<div class="tagline">New York Leather House &bull; Est. 1941</div>
+		<ul class="nav-bar">
+			<li class="selected"><a href="index.html">Lookbook</a></li>
+			<li><a href="about.html">Leather Craft</a></li>
+			<li><a href="blog.html">Style Notes</a></li>
+		</ul>
+	</div>
+
+	<div class="wrapper">
+		<div class="editorial-hero">
+			<img src="images/tabby.jpg" alt="Coach Tabby Flagship Handbag">
+			<div class="hero-copy">
+				<h1>The Coach New York Archive</h1>
+				<p>Celebrating over eight decades of Manhattan leathercraft, brass turnlock hardware, and iconic American silhouettes designed to age with character.</p>
+				<p class="template-link">Original Website Template: <a href="https://freewebsitetemplates.com/preview/laboratorywebsitetemplate/index.html" target="_blank">https://freewebsitetemplates.com/preview/laboratorywebsitetemplate/index.html</a></p>
+				<p style="color: #5a1829; font-size: 13px;"><em>Custom CSS: Warm cream &amp; oxblood palette, offset editorial shadow frame, and alternating lookbook rows.</em></p>
+			</div>
+		</div>
+
+		<div class="stylist-box">
+			<h2>Coach Occasion &amp; Bag Stylist</h2>
+			<p>Select your daily lifestyle or event below to get a personalized Coach handbag recommendation:</p>
+			<div class="stylist-row">
+				<select id="occasionSelect">
+					<option value="">-- Choose an Occasion --</option>
+					<option value="work">Work &amp; Laptop Commute</option>
+					<option value="evening">Dinner Date &amp; Evening Out</option>
+					<option value="weekend">Weekend Errands &amp; Travel</option>
+					<option value="classic">Everyday Minimalist Chic</option>
+				</select>
+				<button type="button" onclick="matchCoachBag()">Find My Bag</button>
+			</div>
+			<div id="stylistResult" class="stylist-output">Select an occasion above and click "Find My Bag" for your Coach match.</div>
+		</div>
+
+		<h2 class="section-heading">Signature Silhouettes</h2>
+
+		<div class="lookbook-row">
+			<img src="images/rogue.jpg" alt="Coach Rogue 25">
+			<div class="lookbook-text">
+				<span class="lookbook-tag">Glove-Tanned Leather &bull; &yen;104,500</span>
+				<h3>Coach Rogue 25</h3>
+				<p>Inspired by free spirits and dreamers, the Rogue features luggage top handles, three organized interior compartments, and signature brass clochette detailing.</p>
+			</div>
+		</div>
+
+		<div class="lookbook-row reverse">
+			<img src="images/brooklyn.jpg" alt="Coach Brooklyn 28">
+			<div class="lookbook-text">
+				<span class="lookbook-tag">Natural Grain Leather &bull; &yen;44,000</span>
+				<h3>Coach Brooklyn Shoulder Bag 28</h3>
+				<p>A sleek, minimalist New York hobo silhouette crafted in supple grain leather with a wide shoulder strap and effortless magnetic closure.</p>
+			</div>
+		</div>
+
+		<div class="lookbook-row">
+			<img src="images/willow.jpg" alt="Coach Willow Tote">
+			<div class="lookbook-text">
+				<span class="lookbook-tag">Crossgrain Leather &bull; &yen;59,400</span>
+				<h3>Coach Willow Tote</h3>
+				<p>Not too big and not too small, the Willow Tote carries daily essentials with two open pockets, a secure center zip compartment, and iconic turnlock closure.</p>
+			</div>
+		</div>
+
+		<div class="lookbook-row reverse">
+			<img src="images/lana.jpg" alt="Coach Lana Shoulder Bag">
+			<div class="lookbook-text">
+				<span class="lookbook-tag">Polished Pebble Leather &bull; &yen;74,800</span>
+				<h3>Coach Lana Shoulder Bag</h3>
+				<p>Combining sculptural curves with everyday organization, the Lana pairs soft pebbled leather with generous twin compartments.</p>
+			</div>
+		</div>
+
+		<div class="lookbook-row">
+			<img src="images/cassie.jpg" alt="Coach Cassie Crossbody 19">
+			<div class="lookbook-text">
+				<span class="lookbook-tag">Refined Pebble Leather &bull; &yen;44,000</span>
+				<h3>Coach Cassie Crossbody 19</h3>
+				<p>Compact and versatile, the Cassie 19 comes with three interchangeable straps—chain, short leather, and crossbody—for effortless day-to-night wear.</p>
+			</div>
+		</div>
+	</div>
+
+	<div class="footer">
+		<p>Student ID: 26224574 | Name: Aakriti Thapaliya | Coach New York Lookbook &copy; 2026</p>
+	</div>
+
+	<script>
+		// Welcome pop-up message on index.html only
+		alert("Welcome to Coach New York Lookbook! Created by Aakriti Thapaliya (26224574)");
+
+		// Beginner-friendly JS function taking user selection
+		function matchCoachBag() {
+			var choice = document.getElementById("occasionSelect").value;
+			var output = document.getElementById("stylistResult");
+
+			if (choice == "work") {
+				output.innerHTML = "<strong>Recommended: Coach Willow Tote (&yen;59,400) or Lana Shoulder Bag (&yen;74,800)</strong> — Spacious center zip compartments keep notebooks, tablets, and daily essentials neatly organized.";
+			} else if (choice == "evening") {
+				output.innerHTML = "<strong>Recommended: Coach Tabby 26 (&yen;68,200) or Cassie Crossbody 19 (&yen;44,000)</strong> — Sculptural brass hardware and detachable chain straps elevate any evening outfit.";
+			} else if (choice == "weekend") {
+				output.innerHTML = "<strong>Recommended: Coach Brooklyn Shoulder Bag 28 (&yen;44,000)</strong> — Lightweight natural grain leather sits comfortably on your shoulder all day.";
+			} else if (choice == "classic") {
+				output.innerHTML = "<strong>Recommended: Coach Rogue 25 (&yen;104,500)</strong> — Crafted in iconic glove-tanned leather with timeless luggage handles that never go out of style.";
+			} else {
+				output.innerHTML = "Please choose an occasion from the dropdown menu first!";
+			}
+		}
+	</script>
+</body>
+</html>

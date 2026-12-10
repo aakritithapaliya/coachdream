@@ -1,0 +1,244 @@
+/* Coach New York Editorial Lookbook - Custom CSS by Aakriti Thapaliya (26224574) */
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #faf6f0;
+	color: #2b211e;
+	font-family: "Georgia", "Times New Roman", serif;
+}
+
+.masthead {
+	background-color: #ffffff;
+	border-bottom: 2px solid #5a1829;
+	text-align: center;
+	padding: 22px 20px 14px;
+}
+
+.masthead img {
+	width: 220px;
+	height: 75px;
+	object-fit: contain;
+	background-color: #ffffff;
+	padding: 4px 10px;
+	border: 2px solid #5a1829;
+	border-radius: 4px;
+}
+
+.tagline {
+	font-size: 12px;
+	letter-spacing: 3px;
+	text-transform: uppercase;
+	color: #5a1829;
+	margin: 8px 0 14px;
+}
+
+.nav-bar {
+	list-style: none;
+	margin: 0;
+	padding: 10px 0 0;
+	border-top: 1px solid #e2d6c5;
+	display: flex;
+	justify-content: center;
+	gap: 32px;
+}
+
+.nav-bar li a {
+	text-decoration: none;
+	color: #2b211e;
+	font-size: 14px;
+	font-weight: bold;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+	padding-bottom: 6px;
+}
+
+.nav-bar li.selected a,
+.nav-bar li a:hover {
+	color: #5a1829;
+	border-bottom: 3px solid #5a1829;
+}
+
+.wrapper {
+	width: 920px;
+	margin: 32px auto;
+}
+
+/* Split Asymmetric Editorial Hero */
+.editorial-hero {
+	display: flex;
+	align-items: center;
+	gap: 30px;
+	background-color: #fffdf9;
+	border: 2px solid #5a1829;
+	box-shadow: 8px 8px 0px #5a1829;
+	padding: 26px;
+	margin-bottom: 36px;
+}
+
+.editorial-hero img {
+	width: 340px;
+	height: 260px;
+	flex-shrink: 0;
+	object-fit: cover;
+	border: 1px solid #b8860b;
+}
+
+.hero-copy {
+	min-width: 0;
+	overflow-wrap: break-word;
+	word-break: break-word;
+}
+
+.hero-copy h1 {
+	margin: 0 0 10px;
+	color: #5a1829;
+	font-size: 28px;
+}
+
+.hero-copy p {
+	font-size: 15px;
+	line-height: 1.65;
+	margin: 8px 0;
+}
+
+.template-link a {
+	color: #5a1829;
+	font-weight: bold;
+}
+
+/* Interactive Stylist Box */
+.stylist-box {
+	background-color: #5a1829;
+	color: #faf6f0;
+	padding: 24px 28px;
+	border-radius: 6px;
+	margin-bottom: 36px;
+	border-left: 8px solid #d4af37;
+}
+
+.stylist-box h2 {
+	margin: 0 0 8px;
+	color: #f7e3b5;
+	font-size: 22px;
+}
+
+.stylist-row {
+	display: flex;
+	gap: 12px;
+	margin: 14px 0;
+}
+
+.stylist-row select {
+	flex: 1;
+	padding: 10px 12px;
+	font-size: 15px;
+	font-family: "Georgia", serif;
+	border: 1px solid #d4af37;
+	background-color: #fffdf9;
+	color: #2b211e;
+}
+
+.stylist-row button {
+	padding: 10px 22px;
+	background-color: #d4af37;
+	color: #2b211e;
+	font-weight: bold;
+	font-size: 15px;
+	border: none;
+	cursor: pointer;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.stylist-row button:hover {
+	background-color: #f3d77c;
+}
+
+.stylist-output {
+	background-color: #42101d;
+	border: 1px solid #d4af37;
+	padding: 12px 16px;
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+/* Alternating Editorial Lookbook Rows */
+.section-heading {
+	text-align: center;
+	color: #5a1829;
+	font-size: 22px;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	margin-bottom: 22px;
+	border-bottom: 1px solid #d5c5b0;
+	padding-bottom: 10px;
+}
+
+.lookbook-row {
+	display: flex;
+	align-items: center;
+	gap: 28px;
+	background-color: #ffffff;
+	border: 1px solid #e2d6c5;
+	padding: 18px;
+	margin-bottom: 20px;
+}
+
+.lookbook-row.reverse {
+	flex-direction: row-reverse;
+}
+
+.lookbook-row img {
+	width: 240px;
+	height: 185px;
+	flex-shrink: 0;
+	object-fit: cover;
+	border: 1px solid #5a1829;
+}
+
+.lookbook-text h3 {
+	margin: 0 0 6px;
+	color: #5a1829;
+	font-size: 20px;
+}
+
+.lookbook-tag {
+	display: inline-block;
+	background-color: #f3e8dc;
+	color: #5a1829;
+	font-size: 12px;
+	font-weight: bold;
+	padding: 3px 10px;
+	margin-bottom: 8px;
+	text-transform: uppercase;
+}
+
+.lookbook-text p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+/* Subpage Cards */
+.page-panel {
+	background-color: #ffffff;
+	border: 1px solid #e2d6c5;
+	border-top: 4px solid #5a1829;
+	padding: 26px 30px;
+	margin-bottom: 24px;
+	line-height: 1.75;
+}
+
+.page-panel h2 {
+	color: #5a1829;
+	margin-top: 0;
+}
+
+.footer {
+	background-color: #2b211e;
+	color: #f5efe8;
+	text-align: center;
+	padding: 20px;
+	font-size: 14px;
+	border-top: 3px solid #5a1829;
+}
